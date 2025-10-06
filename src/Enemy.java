@@ -1,7 +1,3 @@
-import java.util.ArrayList;
-
-
-
 public class Enemy {
     // Members
     private String name;
